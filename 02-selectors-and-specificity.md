@@ -1,0 +1,119 @@
+# 02. CSS Selectors and Specificity
+
+## 1. What is a selector?
+
+A selector chooses which HTML elements a CSS rule will style.
+
+## 2. Basic selectors
+
+```css
+* {
+  box-sizing: border-box;
+}
+
+p {
+  color: #333;
+}
+
+.card {
+  padding: 20px;
+}
+
+#main-title {
+  color: navy;
+}
+```
+
+| Selector | Selects |
+|---|---|
+| `*` | All elements |
+| `p` | All paragraph elements |
+| `.card` | Elements with class card |
+| `#main-title` | Element with that ID |
+
+## 3. Grouping and combinators
+
+```css
+h1, h2, h3 {
+  font-family: Arial, sans-serif;
+}
+
+article p {
+  line-height: 1.6;
+}
+
+.menu > li {
+  list-style: none;
+}
+
+h2 + p {
+  margin-top: 0;
+}
+```
+
+- Space: descendant selector.
+- `>`: direct child.
+- `+`: next sibling.
+- `~`: following siblings.
+
+## 4. Attribute selectors
+
+```css
+input[type="email"] {
+  border-color: teal;
+}
+
+a[target="_blank"] {
+  text-decoration: underline;
+}
+```
+
+## 5. Pseudo-classes
+
+Pseudo-classes select elements in a particular state or position.
+
+```css
+a:hover {
+  color: crimson;
+}
+
+input:focus {
+  outline: 2px solid royalblue;
+}
+
+li:first-child {
+  font-weight: bold;
+}
+```
+
+## 6. Pseudo-elements
+
+Pseudo-elements style a specific part of an element.
+
+```css
+p::first-letter {
+  font-size: 2em;
+}
+
+.note::before {
+  content: "Note: ";
+}
+```
+
+## 7. Specificity
+
+Specificity is the selector weight used when competing declarations have the same cascade origin and importance.
+
+A simplified comparison:
+1. ID selectors
+2. Class, attribute, and pseudo-class selectors
+3. Type and pseudo-element selectors
+
+Inline styles have a higher priority than normal selector rules. If specificity is equal, the later rule generally wins.
+
+## Best practices
+- Prefer classes for reusable styling.
+- Keep selectors simple.
+- Avoid unnecessary ID selectors for styling.
+- Do not use `!important` as a routine solution.
+- Remember that specificity is only one part of the cascade.
