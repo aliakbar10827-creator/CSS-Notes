@@ -19,6 +19,9 @@ Common values:
 .hidden-item { display: none; }
 ```
 
+### Output
+Elements with `block-item` start on a new line. `inline-item` elements flow with text. `button-like` elements flow inline but can have width and height. `hidden-item` is not displayed and takes no layout space.
+
 `display: none` removes the element from the layout and accessibility tree in the usual rendering model. It is different from `visibility: hidden`, which hides the element while keeping its layout space.
 
 ## 2. Position property
@@ -41,6 +44,9 @@ Common values:
 }
 ```
 
+### Output
+The parent becomes a positioning reference. The badge appears 8 pixels from the parent's top-right corner. The help element stays 20 pixels from the viewport's bottom-right corner while scrolling.
+
 Position values:
 - `static`: normal default positioning.
 - `relative`: remains in normal flow but can be offset.
@@ -59,6 +65,9 @@ Position values:
 }
 ```
 
+### Output
+The modal is assigned a stacking level of 100 within its stacking context, helping it appear above lower-stacked elements in that context.
+
 A larger number does not always place an element above everything; stacking contexts affect the result.
 
 ## 4. Overflow
@@ -69,7 +78,10 @@ A larger number does not always place an element above everything; stacking cont
 }
 ```
 
+### Output
+If the panel's content is larger than its available space, the browser provides scrollbars when needed.
+
 Common values: `visible`, `hidden`, `scroll`, and `auto`.
 
-## Best practices
+## Good coding habits
 Use normal document flow where possible. Choose positioning for overlays and intentional offsets rather than building the entire page with absolute positioning.
