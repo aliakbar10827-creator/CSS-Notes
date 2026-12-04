@@ -11,9 +11,8 @@ Flexbox is a one-dimensional layout system. It arranges items in a row or column
 ```
 
 ### Output
-The direct children of the container are arranged in a row by default.
 
-The direct children become flex items.
+[View the actual browser-rendered result](https://raw.githack.com/aliakbar10827-creator/CSS-Notes/main/demos/index.html#flex)
 
 ## 3. Main axis and cross axis
 - **Main axis:** direction in which flex items are laid out.
@@ -34,15 +33,8 @@ The axes change when `flex-direction` changes.
 ```
 
 ### Output
-The child items are placed in a row, spread across the available width, aligned in the center vertically, and separated by 16 pixels. Items can move onto another line when space runs out.
 
-| Property | Purpose |
-|---|---|
-| `flex-direction` | Row or column direction |
-| `justify-content` | Distribution along main axis |
-| `align-items` | Alignment along cross axis |
-| `flex-wrap` | Whether items can wrap |
-| `gap` | Space between items |
+[View the actual browser-rendered result](https://raw.githack.com/aliakbar10827-creator/CSS-Notes/main/demos/index.html#flex)
 
 ## 5. Flex item properties
 ```css
@@ -55,9 +47,8 @@ The child items are placed in a row, spread across the available width, aligned 
 ```
 
 ### Output
-Each item starts with a 200-pixel basis, can grow to use free space, and can shrink when space is limited. The featured item aligns to the start of the cross axis.
 
-The `flex` shorthand combines grow, shrink, and basis.
+[View the actual browser-rendered result](https://raw.githack.com/aliakbar10827-creator/CSS-Notes/main/demos/index.html#flex)
 
 ## 6. Centering example
 ```css
@@ -70,7 +61,30 @@ The `flex` shorthand combines grow, shrink, and basis.
 ```
 
 ### Output
-The child content is centered horizontally and vertically inside a container that is at least 300 pixels tall.
+
+[View the actual browser-rendered result](https://raw.githack.com/aliakbar10827-creator/CSS-Notes/main/demos/index.html#flex)
 
 ## When to use Flexbox
 Use Flexbox for navigation bars, button groups, card rows, and layouts where items mainly flow in one direction. Use Grid for stronger two-dimensional control.
+
+## Extra Information
+
+- The direct children of the container are arranged in a row by default.
+  
+  The direct children become flex items.
+
+- The child items are placed in a row, spread across the available width, aligned in the center vertically, and separated by 16 pixels. Items can move onto another line when space runs out.
+  
+  | Property | Purpose |
+  |---|---|
+  | `flex-direction` | Row or column direction |
+  | `justify-content` | Distribution along main axis |
+  | `align-items` | Alignment along cross axis |
+  | `flex-wrap` | Whether items can wrap |
+  | `gap` | Space between items |
+
+- Each item starts with a 200-pixel basis, can grow to use free space, and can shrink when space is limited. The featured item aligns to the start of the cross axis.
+  
+  The `flex` shorthand combines grow, shrink, and basis.
+
+- The child content is centered horizontally and vertically inside a container that is at least 300 pixels tall.
