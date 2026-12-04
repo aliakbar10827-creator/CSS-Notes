@@ -25,14 +25,8 @@ p {
 ```
 
 ### Output
-All elements use the border-box sizing model. Paragraphs become dark gray, elements with the `card` class receive 20 pixels of padding, and the element with ID `main-title` becomes navy blue.
 
-| Selector | Selects |
-|---|---|
-| `*` | All elements |
-| `p` | All paragraph elements |
-| `.card` | Elements with class card |
-| `#main-title` | Element with that ID |
+[View the actual browser-rendered result](https://raw.githack.com/aliakbar10827-creator/CSS-Notes/main/demos/index.html#selectors)
 
 ## 3. Grouping and combinators
 
@@ -55,12 +49,8 @@ h2 + p {
 ```
 
 ### Output
-All h1, h2, and h3 headings use Arial when available. Paragraphs inside articles have a line height of 1.6. Direct list items inside .menu lose their bullets, and a paragraph immediately after an h2 has no top margin.
 
-- Space: descendant selector.
-- `>`: direct child.
-- `+`: next sibling.
-- `~`: following siblings.
+[View the actual browser-rendered result](https://raw.githack.com/aliakbar10827-creator/CSS-Notes/main/demos/index.html#selectors)
 
 ## 4. Attribute selectors
 
@@ -75,7 +65,8 @@ a[target="_blank"] {
 ```
 
 ### Output
-Email input fields get teal borders. Links that open in a new tab are underlined.
+
+[View the actual browser-rendered result](https://raw.githack.com/aliakbar10827-creator/CSS-Notes/main/demos/index.html#selectors)
 
 ## 5. Pseudo-classes
 
@@ -96,7 +87,8 @@ li:first-child {
 ```
 
 ### Output
-A link turns crimson when the pointer is over it. A focused input gets a blue outline. The first list item appears bold.
+
+[View the actual browser-rendered result](https://raw.githack.com/aliakbar10827-creator/CSS-Notes/main/demos/index.html#selectors)
 
 ## 6. Pseudo-elements
 
@@ -113,7 +105,8 @@ p::first-letter {
 ```
 
 ### Output
-The first letter of each paragraph appears larger. Elements with the `note` class display **Note:** before their content.
+
+[View the actual browser-rendered result](https://raw.githack.com/aliakbar10827-creator/CSS-Notes/main/demos/index.html#selectors)
 
 ## 7. Specificity
 
@@ -132,3 +125,27 @@ Inline styles have a higher priority than normal selector rules. If specificity 
 - Avoid unnecessary ID selectors for styling.
 - Do not use `!important` as a routine solution.
 - Remember that specificity is only one part of the cascade.
+
+## Extra Information
+
+- All elements use the border-box sizing model. Paragraphs become dark gray, elements with the `card` class receive 20 pixels of padding, and the element with ID `main-title` becomes navy blue.
+  
+  | Selector | Selects |
+  |---|---|
+  | `*` | All elements |
+  | `p` | All paragraph elements |
+  | `.card` | Elements with class card |
+  | `#main-title` | Element with that ID |
+
+- All h1, h2, and h3 headings use Arial when available. Paragraphs inside articles have a line height of 1.6. Direct list items inside .menu lose their bullets, and a paragraph immediately after an h2 has no top margin.
+  
+  - Space: descendant selector.
+  - `>`: direct child.
+  - `+`: next sibling.
+  - `~`: following siblings.
+
+- Email input fields get teal borders. Links that open in a new tab are underlined.
+
+- A link turns crimson when the pointer is over it. A focused input gets a blue outline. The first list item appears bold.
+
+- The first letter of each paragraph appears larger. Elements with the `note` class display **Note:** before their content.
