@@ -24,6 +24,9 @@ p {
 }
 ```
 
+### Output
+All elements use the border-box sizing model. Paragraphs become dark gray, elements with the `card` class receive 20 pixels of padding, and the element with ID `main-title` becomes navy blue.
+
 | Selector | Selects |
 |---|---|
 | `*` | All elements |
@@ -51,6 +54,9 @@ h2 + p {
 }
 ```
 
+### Output
+All h1, h2, and h3 headings use Arial when available. Paragraphs inside articles have a line height of 1.6. Direct list items inside .menu lose their bullets, and a paragraph immediately after an h2 has no top margin.
+
 - Space: descendant selector.
 - `>`: direct child.
 - `+`: next sibling.
@@ -67,6 +73,9 @@ a[target="_blank"] {
   text-decoration: underline;
 }
 ```
+
+### Output
+Email input fields get teal borders. Links that open in a new tab are underlined.
 
 ## 5. Pseudo-classes
 
@@ -86,6 +95,9 @@ li:first-child {
 }
 ```
 
+### Output
+A link turns crimson when the pointer is over it. A focused input gets a blue outline. The first list item appears bold.
+
 ## 6. Pseudo-elements
 
 Pseudo-elements style a specific part of an element.
@@ -100,6 +112,9 @@ p::first-letter {
 }
 ```
 
+### Output
+The first letter of each paragraph appears larger. Elements with the `note` class display **Note:** before their content.
+
 ## 7. Specificity
 
 Specificity is the selector weight used when competing declarations have the same cascade origin and importance.
@@ -111,7 +126,7 @@ A simplified comparison:
 
 Inline styles have a higher priority than normal selector rules. If specificity is equal, the later rule generally wins.
 
-## Best practices
+## Good coding habits
 - Prefer classes for reusable styling.
 - Keep selectors simple.
 - Avoid unnecessary ID selectors for styling.
