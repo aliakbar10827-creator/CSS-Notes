@@ -9,6 +9,10 @@ Flexbox is a one-dimensional layout system. It arranges items in a row or column
   display: flex;
 }
 ```
+
+### Output
+The direct children of the container are arranged in a row by default.
+
 The direct children become flex items.
 
 ## 3. Main axis and cross axis
@@ -29,6 +33,9 @@ The axes change when `flex-direction` changes.
 }
 ```
 
+### Output
+The child items are placed in a row, spread across the available width, aligned in the center vertically, and separated by 16 pixels. Items can move onto another line when space runs out.
+
 | Property | Purpose |
 |---|---|
 | `flex-direction` | Row or column direction |
@@ -46,6 +53,10 @@ The axes change when `flex-direction` changes.
 }
 .featured { align-self: flex-start; }
 ```
+
+### Output
+Each item starts with a 200-pixel basis, can grow to use free space, and can shrink when space is limited. The featured item aligns to the start of the cross axis.
+
 The `flex` shorthand combines grow, shrink, and basis.
 
 ## 6. Centering example
@@ -57,6 +68,9 @@ The `flex` shorthand combines grow, shrink, and basis.
   min-height: 300px;
 }
 ```
+
+### Output
+The child content is centered horizontally and vertically inside a container that is at least 300 pixels tall.
 
 ## When to use Flexbox
 Use Flexbox for navigation bars, button groups, card rows, and layouts where items mainly flow in one direction. Use Grid for stronger two-dimensional control.
