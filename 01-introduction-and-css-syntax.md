@@ -20,14 +20,8 @@ p {
 ```
 
 ### Output
-Every paragraph (`<p>`) on the connected HTML page appears blue with a font size of 18 pixels.
 
-A CSS rule contains:
-- **Selector:** `p` — chooses the elements to style.
-- **Declaration block:** the content inside curly braces.
-- **Property:** `color`, `font-size`.
-- **Value:** `blue`, `18px`.
-- **Declaration:** a property-value pair ending in a semicolon.
+[View the actual browser-rendered result](https://raw.githack.com/aliakbar10827-creator/CSS-Notes/main/demos/index.html#syntax)
 
 ## 3. Three ways to add CSS
 
@@ -38,9 +32,8 @@ In HTML:
 ```
 
 ### Output
-The browser loads styles from the external file named `style.css`, if the path is correct.
 
-Styles are stored in a separate file and can be reused across pages.
+[View the actual browser-rendered result](https://raw.githack.com/aliakbar10827-creator/CSS-Notes/main/demos/index.html#syntax)
 
 ### Internal CSS
 ```html
@@ -52,7 +45,8 @@ Styles are stored in a separate file and can be reused across pages.
 ```
 
 ### Output
-The page's `h1` headings appear navy blue.
+
+[View the actual browser-rendered result](https://raw.githack.com/aliakbar10827-creator/CSS-Notes/main/demos/index.html#syntax)
 
 ### Inline CSS
 ```html
@@ -60,9 +54,8 @@ The page's `h1` headings appear navy blue.
 ```
 
 ### Output
-The paragraph **Hello!** appears green.
 
-Inline styles are useful in limited cases but are usually harder to maintain.
+[View the actual browser-rendered result](https://raw.githack.com/aliakbar10827-creator/CSS-Notes/main/demos/index.html#syntax)
 
 ## 4. CSS comments
 
@@ -74,7 +67,8 @@ h1 {
 ```
 
 ### Output
-The page's `h1` headings appear purple. The comment is ignored by the browser.
+
+[View the actual browser-rendered result](https://raw.githack.com/aliakbar10827-creator/CSS-Notes/main/demos/index.html#syntax)
 
 ## 5. The cascade
 
@@ -86,3 +80,26 @@ When more than one CSS rule applies to an element, the browser considers origin,
 - Choose meaningful class names.
 - Keep related rules together.
 - Avoid unnecessary repeated declarations.
+
+## Extra Information
+
+- Every paragraph (`<p>`) on the connected HTML page appears blue with a font size of 18 pixels.
+  
+  A CSS rule contains:
+  - **Selector:** `p` — chooses the elements to style.
+  - **Declaration block:** the content inside curly braces.
+  - **Property:** `color`, `font-size`.
+  - **Value:** `blue`, `18px`.
+  - **Declaration:** a property-value pair ending in a semicolon.
+
+- The browser loads styles from the external file named `style.css`, if the path is correct.
+  
+  Styles are stored in a separate file and can be reused across pages.
+
+- The page's `h1` headings appear navy blue.
+
+- The paragraph **Hello!** appears green.
+  
+  Inline styles are useful in limited cases but are usually harder to maintain.
+
+- The page's `h1` headings appear purple. The comment is ignored by the browser.
