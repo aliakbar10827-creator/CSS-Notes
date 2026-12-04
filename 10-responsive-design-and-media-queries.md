@@ -9,6 +9,9 @@ Include this in the HTML `head`:
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 ```
 
+### Output
+The browser uses the device's screen width as the page viewport, helping the layout display at an appropriate scale on phones and tablets.
+
 ## 3. Flexible sizing
 ```css
 .container {
@@ -21,6 +24,9 @@ img {
   height: auto;
 }
 ```
+
+### Output
+The container stays within 1100 pixels and keeps space at the sides on smaller screens. Images shrink to fit their containers while keeping their proportions.
 
 ## 4. Media queries
 A media query applies styles when a condition matches.
@@ -36,6 +42,9 @@ A media query applies styles when a condition matches.
 }
 ```
 
+### Output
+On screens wider than 700 pixels, cards appear in three columns. At 700 pixels wide or less, they appear in one column.
+
 ## 5. Mobile-first approach
 Start with styles for smaller screens, then add changes for larger screens.
 
@@ -46,6 +55,9 @@ Start with styles for smaller screens, then add changes for larger screens.
   .container { padding: 2rem; }
 }
 ```
+
+### Output
+The container has 1rem of padding on small screens and 2rem of padding on screens 768 pixels wide or larger.
 
 ## 6. Responsive techniques
 - Use flexible widths and max-width.
@@ -67,4 +79,8 @@ Start with styles for smaller screens, then add changes for larger screens.
   }
 }
 ```
+
+### Output
+When the device asks for reduced motion, animations and transitions become extremely short and smooth scrolling is disabled.
+
 Responsive design is about making content usable at different sizes, not merely shrinking a desktop page.
