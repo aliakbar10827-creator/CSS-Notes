@@ -7,6 +7,10 @@
   border-radius: 12px;
 }
 ```
+
+### Output
+The card gets a 2-pixel light gray border with rounded corners.
+
 The border shorthand combines width, style, and color.
 
 ## 2. Border radius
@@ -20,18 +24,29 @@ The border shorthand combines width, style, and color.
 }
 ```
 
+### Output
+The rounded element gets 8-pixel corners. The circle element becomes a 100-by-100-pixel circle when its dimensions are applied.
+
 ## 3. Box shadows
 ```css
 .card {
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
 }
 ```
+
+### Output
+The card gets a soft shadow below it, with a 4-pixel vertical offset and 12-pixel blur.
+
 A box shadow can include horizontal offset, vertical offset, blur, spread, and color.
 
 ## 4. Opacity
 ```css
 .faded { opacity: 0.6; }
 ```
+
+### Output
+The element and all its children appear at 60% opacity, so the content looks faded.
+
 Opacity affects the entire element, including its children. Use an alpha color when only the background should be transparent.
 
 ## 5. Gradients and filters
@@ -44,6 +59,10 @@ Opacity affects the entire element, including its children. Use an alpha color w
   filter: grayscale(100%);
 }
 ```
+
+### Output
+The banner has a diagonal blue-to-purple gradient. The photo appears in grayscale without color.
+
 Other filter functions include `blur()`, `brightness()`, and `contrast()`.
 
 ## Design advice
