@@ -1,8 +1,14 @@
 # CSS Notes
 
-> A clean, beginner-friendly CSS learning guide — organized into numbered Markdown files with clear explanations, examples, and visual outputs.
+> A clean, beginner-friendly CSS learning guide with explanations, code examples, and actual browser-rendered demonstrations.
 
 CSS (Cascading Style Sheets) controls the presentation of HTML pages: colors, typography, spacing, layouts, responsive behavior, and visual effects.
+
+## Browser output demos
+
+[Open all 12 CSS examples in the browser](https://raw.githack.com/aliakbar10827-creator/CSS-Notes/main/demos/index.html)
+
+Each topic's **Output** section links to its matching live example. Extra explanations removed from Output sections are collected under **Extra Information** at the end of the topic.
 
 ## Learning roadmap
 
@@ -21,8 +27,6 @@ CSS (Cascading Style Sheets) controls the presentation of HTML pages: colors, ty
 | 11 | Transitions, transforms and animations | [11-transitions-transforms-and-animations.md](11-transitions-transforms-and-animations.md) |
 | 12 | Variables, functions and best practices | [12-variables-functions-and-best-practices.md](12-variables-functions-and-best-practices.md) |
 
-## Note format
-Each topic includes easy explanations, CSS examples, and an **Output** section describing the visual result when the styles are applied to matching HTML.
-
 ## Remember
-HTML provides structure, CSS provides presentation, and JavaScript provides behavior. These repository files are Markdown learning notes, not separate project source files.
+
+HTML provides structure, CSS provides presentation, and JavaScript provides behavior. The demo page contains real HTML and CSS so you can see the visual result in a browser.
