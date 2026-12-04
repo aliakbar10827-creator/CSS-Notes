@@ -12,9 +12,8 @@ A transition makes a property change smoothly over a duration.
 ```
 
 ### Output
-The button is royal blue normally. When the pointer moves over it, its background smoothly changes to navy over 200 milliseconds.
 
-Common properties include `transition-property`, `transition-duration`, `transition-timing-function`, and `transition-delay`.
+[View the actual browser-rendered result](https://raw.githack.com/aliakbar10827-creator/CSS-Notes/main/demos/index.html#motion)
 
 ## 2. Transforms
 Transforms change an element's visual position, size, rotation, or skew.
@@ -25,9 +24,8 @@ Transforms change an element's visual position, size, rotation, or skew.
 ```
 
 ### Output
-When the pointer moves over the card, it moves 4 pixels upward. The icon is rotated 15 degrees.
 
-Common functions include `translate()`, `scale()`, `rotate()`, and `skew()`.
+[View the actual browser-rendered result](https://raw.githack.com/aliakbar10827-creator/CSS-Notes/main/demos/index.html#motion)
 
 ## 3. Keyframe animations
 ```css
@@ -42,7 +40,8 @@ Common functions include `translate()`, `scale()`, `rotate()`, and `skew()`.
 ```
 
 ### Output
-An element with the `message` class gradually appears, changing from transparent to fully visible over half a second.
+
+[View the actual browser-rendered result](https://raw.githack.com/aliakbar10827-creator/CSS-Notes/main/demos/index.html#motion)
 
 ## 4. Animation properties
 - `animation-name`: keyframes to use.
@@ -64,6 +63,21 @@ An element with the `message` class gradually appears, changing from transparent
 ```
 
 ### Output
-For users whose devices request reduced motion, elements with the `animated` class do not animate or transition.
 
-Use motion for helpful feedback, not distraction. Avoid unnecessary flashing or constant movement.
+[View the actual browser-rendered result](https://raw.githack.com/aliakbar10827-creator/CSS-Notes/main/demos/index.html#motion)
+
+## Extra Information
+
+- The button is royal blue normally. When the pointer moves over it, its background smoothly changes to navy over 200 milliseconds.
+  
+  Common properties include `transition-property`, `transition-duration`, `transition-timing-function`, and `transition-delay`.
+
+- When the pointer moves over the card, it moves 4 pixels upward. The icon is rotated 15 degrees.
+  
+  Common functions include `translate()`, `scale()`, `rotate()`, and `skew()`.
+
+- An element with the `message` class gradually appears, changing from transparent to fully visible over half a second.
+
+- For users whose devices request reduced motion, elements with the `animated` class do not animate or transition.
+  
+  Use motion for helpful feedback, not distraction. Avoid unnecessary flashing or constant movement.
