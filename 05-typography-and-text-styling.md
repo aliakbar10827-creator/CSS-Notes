@@ -9,9 +9,8 @@ body {
 ```
 
 ### Output
-Text on the page uses Arial when available. If it is not available, the browser tries Helvetica and then a sans-serif font.
 
-Provide fallback fonts in case the first choice is unavailable.
+[View the actual browser-rendered result](https://raw.githack.com/aliakbar10827-creator/CSS-Notes/main/demos/index.html#type)
 
 ## 2. Font size and weight
 
@@ -28,10 +27,8 @@ p {
 ```
 
 ### Output
-The h1 heading appears larger and bold. Paragraph text appears at the root font size with normal weight.
 
-- `font-size`: text size.
-- `font-weight`: thickness, often 400 for normal and 700 for bold.
+[View the actual browser-rendered result](https://raw.githack.com/aliakbar10827-creator/CSS-Notes/main/demos/index.html#type)
 
 ## 3. Text alignment and decoration
 
@@ -50,7 +47,8 @@ a {
 ```
 
 ### Output
-Headings are centered, links have no underline, and text inside elements with the `uppercase` class is displayed in capital letters.
+
+[View the actual browser-rendered result](https://raw.githack.com/aliakbar10827-creator/CSS-Notes/main/demos/index.html#type)
 
 ## 4. Line height and letter spacing
 
@@ -62,9 +60,8 @@ p {
 ```
 
 ### Output
-Paragraph lines have more vertical space, and the letters have a small amount of extra spacing.
 
-Line height controls the distance between lines. A comfortable line height often improves reading.
+[View the actual browser-rendered result](https://raw.githack.com/aliakbar10827-creator/CSS-Notes/main/demos/index.html#type)
 
 ## 5. Text color and shadows
 
@@ -76,7 +73,8 @@ Line height controls the distance between lines. A comfortable line height often
 ```
 
 ### Output
-Elements with the `title` class display dark gray text with a subtle shadow.
+
+[View the actual browser-rendered result](https://raw.githack.com/aliakbar10827-creator/CSS-Notes/main/demos/index.html#type)
 
 ## 6. Useful typography properties
 - `font-style`: normal or italic.
@@ -96,3 +94,22 @@ Elements with the `title` class display dark gray text with a subtle shadow.
 - Keep long text lines a comfortable width.
 - Use sufficient contrast.
 - Do not rely on font size alone to communicate document structure; use proper HTML headings.
+
+## Extra Information
+
+- Text on the page uses Arial when available. If it is not available, the browser tries Helvetica and then a sans-serif font.
+  
+  Provide fallback fonts in case the first choice is unavailable.
+
+- The h1 heading appears larger and bold. Paragraph text appears at the root font size with normal weight.
+  
+  - `font-size`: text size.
+  - `font-weight`: thickness, often 400 for normal and 700 for bold.
+
+- Headings are centered, links have no underline, and text inside elements with the `uppercase` class is displayed in capital letters.
+
+- Paragraph lines have more vertical space, and the letters have a small amount of extra spacing.
+  
+  Line height controls the distance between lines. A comfortable line height often improves reading.
+
+- Elements with the `title` class display dark gray text with a subtle shadow.
