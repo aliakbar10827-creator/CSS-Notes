@@ -1,6 +1,6 @@
 # CSS Notes
 
-> A clean, beginner-friendly CSS learning guide — organized into numbered Markdown files.
+> A clean, beginner-friendly CSS learning guide — organized into numbered Markdown files with clear explanations, examples, and visual outputs.
 
 CSS (Cascading Style Sheets) controls the presentation of HTML pages: colors, typography, spacing, layouts, responsive behavior, and visual effects.
 
@@ -21,12 +21,8 @@ CSS (Cascading Style Sheets) controls the presentation of HTML pages: colors, ty
 | 11 | Transitions, transforms and animations | [11-transitions-transforms-and-animations.md](11-transitions-transforms-and-animations.md) |
 | 12 | Variables, functions and best practices | [12-variables-functions-and-best-practices.md](12-variables-functions-and-best-practices.md) |
 
-## How to study
-1. Read the notes in order.
-2. Copy each example into a practice stylesheet.
-3. Link the stylesheet to a small HTML page.
-4. Change values and observe the result.
-5. Test layouts at different screen sizes.
+## Note format
+Each topic includes easy explanations, CSS examples, and an **Output** section describing the visual result when the styles are applied to matching HTML.
 
 ## Remember
 HTML provides structure, CSS provides presentation, and JavaScript provides behavior. These repository files are Markdown learning notes, not separate project source files.
