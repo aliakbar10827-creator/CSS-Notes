@@ -22,6 +22,9 @@ Every HTML element is laid out as a rectangular box. The CSS box model describes
 }
 ```
 
+### Output
+The card's content area is 300 pixels wide. It has 20 pixels of padding on each side, a 2-pixel dark border, and 16 pixels of outside margin. With the default content-box sizing, the total width including padding and border is 344 pixels.
+
 With the default `content-box` model, the declared width applies to the content only. Padding and border are added to the outside size.
 
 ## 4. box-sizing
@@ -33,6 +36,9 @@ With the default `content-box` model, the declared width applies to the content 
   box-sizing: border-box;
 }
 ```
+
+### Output
+The declared width and height of elements include their content, padding, and border. This makes sizing easier to manage.
 
 With `border-box`, the declared width includes content, padding, and border. This makes sizing easier to reason about.
 
@@ -46,6 +52,9 @@ With `border-box`, the declared width includes content, padding, and border. Thi
   padding: 1px 2px 3px 4px;  /* top, right, bottom, left */
 }
 ```
+
+### Output
+The box receives the specified spacing on its sides. The comments show how each shorthand value maps to the top, right, bottom, and left sides.
 
 ## 6. Margin collapsing
 
