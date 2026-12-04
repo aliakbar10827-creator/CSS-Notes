@@ -18,16 +18,12 @@ Custom properties store reusable values. They are often declared on `:root` so t
 ```
 
 ### Output
-Elements with the `button` class get a blue background, white text, and 1rem of padding. The color and spacing values can be reused elsewhere in the stylesheet.
 
-Use `var()` to read a custom property. A fallback can be supplied:
-
-```css
-color: var(--text-color, #222);
-```
+[View the actual browser-rendered result](https://raw.githack.com/aliakbar10827-creator/CSS-Notes/main/demos/index.html#variables)
 
 ### Output
-The text uses the value of `--text-color`. If that custom property is not set, the fallback color #222 is used.
+
+[View the actual browser-rendered result](https://raw.githack.com/aliakbar10827-creator/CSS-Notes/main/demos/index.html#variables)
 
 ## 2. Useful CSS functions
 ```css
@@ -45,12 +41,8 @@ The text uses the value of `--text-color`. If that custom property is not set, t
 ```
 
 ### Output
-The container is no wider than 1100 pixels and keeps side space. The title size changes with the viewport but stays between 1.8rem and 3rem. The panel width is calculated as the available width minus 40 pixels.
 
-- `calc()`: performs calculations.
-- `min()`: chooses the smallest value.
-- `max()`: chooses the largest value.
-- `clamp()`: keeps a value between a minimum and maximum.
+[View the actual browser-rendered result](https://raw.githack.com/aliakbar10827-creator/CSS-Notes/main/demos/index.html#variables)
 
 ## 3. Cascade layers
 Cascade layers help organize groups of styles and manage priority.
@@ -64,7 +56,8 @@ Cascade layers help organize groups of styles and manage priority.
 ```
 
 ### Output
-The stylesheet creates named cascade layers in the declared order. The body text uses Arial when available.
+
+[View the actual browser-rendered result](https://raw.githack.com/aliakbar10827-creator/CSS-Notes/main/demos/index.html#variables)
 
 ## 4. Organizing a stylesheet
 1. Reset or base rules
@@ -88,3 +81,24 @@ The stylesheet creates named cascade layers in the declared order. The body text
 
 ## Final reminder
 Good CSS is readable, reusable, responsive, and easy to maintain. Build a clear foundation before adding complex effects.
+
+## Extra Information
+
+- Elements with the `button` class get a blue background, white text, and 1rem of padding. The color and spacing values can be reused elsewhere in the stylesheet.
+  
+  Use `var()` to read a custom property. A fallback can be supplied:
+  
+  ```css
+  color: var(--text-color, #222);
+  ```
+
+- The text uses the value of `--text-color`. If that custom property is not set, the fallback color #222 is used.
+
+- The container is no wider than 1100 pixels and keeps side space. The title size changes with the viewport but stays between 1.8rem and 3rem. The panel width is calculated as the available width minus 40 pixels.
+  
+  - `calc()`: performs calculations.
+  - `min()`: chooses the smallest value.
+  - `max()`: chooses the largest value.
+  - `clamp()`: keeps a value between a minimum and maximum.
+
+- The stylesheet creates named cascade layers in the declared order. The body text uses Arial when available.
