@@ -17,11 +17,17 @@ Custom properties store reusable values. They are often declared on `:root` so t
 }
 ```
 
+### Output
+Elements with the `button` class get a blue background, white text, and 1rem of padding. The color and spacing values can be reused elsewhere in the stylesheet.
+
 Use `var()` to read a custom property. A fallback can be supplied:
 
 ```css
 color: var(--text-color, #222);
 ```
+
+### Output
+The text uses the value of `--text-color`. If that custom property is not set, the fallback color #222 is used.
 
 ## 2. Useful CSS functions
 ```css
@@ -37,6 +43,10 @@ color: var(--text-color, #222);
   width: calc(100% - 40px);
 }
 ```
+
+### Output
+The container is no wider than 1100 pixels and keeps side space. The title size changes with the viewport but stays between 1.8rem and 3rem. The panel width is calculated as the available width minus 40 pixels.
+
 - `calc()`: performs calculations.
 - `min()`: chooses the smallest value.
 - `max()`: chooses the largest value.
@@ -53,6 +63,9 @@ Cascade layers help organize groups of styles and manage priority.
 }
 ```
 
+### Output
+The stylesheet creates named cascade layers in the declared order. The body text uses Arial when available.
+
 ## 4. Organizing a stylesheet
 1. Reset or base rules
 2. Global typography and colors
@@ -61,17 +74,17 @@ Cascade layers help organize groups of styles and manage priority.
 5. Utility classes
 6. Responsive overrides
 
-## 5. Best-practice checklist
-- [ ] Use clear class names.
-- [ ] Prefer reusable rules.
-- [ ] Use custom properties for repeated design values.
-- [ ] Keep selectors simple.
-- [ ] Use Flexbox and Grid for layout.
-- [ ] Make pages responsive.
-- [ ] Check color contrast.
-- [ ] Respect reduced-motion preferences.
-- [ ] Avoid unnecessary `!important`.
-- [ ] Test more than one viewport size.
+## 5. Good CSS habits
+- Use clear class names.
+- Prefer reusable rules.
+- Use custom properties for repeated design values.
+- Keep selectors simple.
+- Use Flexbox and Grid for layout.
+- Make pages responsive.
+- Check color contrast.
+- Respect reduced-motion preferences.
+- Avoid unnecessary `!important`.
+- Test more than one viewport size.
 
 ## Final reminder
 Good CSS is readable, reusable, responsive, and easy to maintain. Build a clear foundation before adding complex effects.
