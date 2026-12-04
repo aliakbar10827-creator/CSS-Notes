@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CSS Notes — Browser Output Demos</title>
+<style>
+:root{font-family:Arial,sans-serif;color:#182230;background:#f3f6fb}*{box-sizing:border-box}body{margin:0;line-height:1.5}.wrap{max-width:1050px;margin:auto;padding:28px 18px}header,.demo{background:white;border:1px solid #dbe3ef;border-radius:14px;padding:22px;margin:18px 0}h1{margin-top:0}h2{margin-top:0;color:#164e8a}nav{display:flex;flex-wrap:wrap;gap:8px}nav a{padding:7px 11px;border-radius:8px;background:#e8f1ff;color:#174b83;text-decoration:none}.sample{padding:18px;background:#f8fafc;border:1px dashed #b8c6d8;border-radius:10px}.row{display:flex;gap:12px;flex-wrap:wrap}.tile{padding:16px;border-radius:8px;background:#dbeafe;flex:1;min-width:110px}.btn{background:#2563eb;color:white;border:0;padding:11px 17px;border-radius:8px;transition:transform .2s,background .2s;cursor:pointer}.btn:hover{background:#1e40af;transform:translateY(-3px)}.card{background:white;border:2px solid #cbd5e1;border-radius:12px;padding:20px;box-shadow:0 5px 14px #0f172a1c}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.grid>div{background:#dbeafe;padding:18px;text-align:center}.box{width:190px;background:#dbeafe;border:4px solid #2563eb;padding:18px;margin:12px}.type h3{font-size:2rem;color:#1d4ed8}.type p{font:italic 18px/1.7 Georgia,serif}.swatches{display:flex;gap:10px;flex-wrap:wrap}.swatches span{padding:18px;color:white;border-radius:8px}.position{position:relative;height:110px;background:#e2e8f0;padding:12px}.position b{position:absolute;right:12px;top:12px;background:#f97316;color:white;padding:8px}.hidden{display:none}.responsive{display:grid;grid-template-columns:2fr 1fr;gap:12px}.responsive div{background:#dbeafe;padding:18px}@media(max-width:600px){.grid{grid-template-columns:1fr 1fr}.responsive{grid-template-columns:1fr}}.circle{width:70px;height:70px;border-radius:50%;background:#06b6d4;animation:pulse 1.6s infinite alternate}@keyframes pulse{to{transform:scale(1.18);opacity:.55}}.muted{color:#64748b;font-size:.92rem}
+</style>
+</head>
+<body><main class="wrap">
+<header><h1>CSS Notes — Browser Output Demos</h1><p>These are live HTML and CSS examples. The output below is rendered by the browser, not written as a text description.</p><nav>
+<a href="#syntax">Syntax</a><a href="#selectors">Selectors</a><a href="#colors">Colors</a><a href="#box">Box model</a><a href="#type">Typography</a><a href="#display">Display</a><a href="#flex">Flexbox</a><a href="#grid">Grid</a><a href="#effects">Effects</a><a href="#responsive">Responsive</a><a href="#motion">Animation</a><a href="#variables">Variables</a>
+</nav></header>
+<section class="demo" id="syntax"><h2>01. CSS syntax</h2><div class="sample"><p style="color:#2563eb;font-size:20px">This paragraph is blue and 20px.</p></div></section>
+<section class="demo" id="selectors"><h2>02. Selectors</h2><div class="sample"><h3 style="color:navy">ID selector heading</h3><p style="color:#374151">Element selector paragraph</p><div class="card">Class selector card</div></div></section>
+<section class="demo" id="colors"><h2>03. Colors, backgrounds and units</h2><div class="sample swatches"><span style="background:#2563eb">Blue</span><span style="background:#0f766e">Teal</span><span style="background:#9333ea">Purple</span></div></section>
+<section class="demo" id="box"><h2>04. CSS box model</h2><div class="sample"><div class="box">Content area + padding + border</div></div></section>
+<section class="demo type" id="type"><h2>05. Typography</h2><div class="sample"><h3>Styled heading</h3><p>Italic Georgia text with a comfortable line height.</p></div></section>
+<section class="demo" id="display"><h2>06. Display and positioning</h2><div class="sample"><span style="display:inline-block;background:#bfdbfe;padding:10px">Inline block one</span> <span style="display:inline-block;background:#bbf7d0;padding:10px">Inline block two</span><div class="position">Relative parent <b>Absolute badge</b></div></div></section>
+<section class="demo" id="flex"><h2>07. Flexbox</h2><div class="sample row"><div class="tile">Item 1</div><div class="tile">Item 2</div><div class="tile">Item 3</div></div></section>
+<section class="demo" id="grid"><h2>08. CSS Grid</h2><div class="sample grid"><div>Column 1</div><div>Column 2</div><div>Column 3</div></div></section>
+<section class="demo" id="effects"><h2>09. Borders, shadows and effects</h2><div class="sample"><div class="card">Rounded corners and a soft shadow</div></div></section>
+<section class="demo" id="responsive"><h2>10. Responsive design</h2><p class="muted">Resize the browser window to see the columns change on narrow screens.</p><div class="sample responsive"><div>Main content</div><div>Sidebar</div></div></section>
+<section class="demo" id="motion"><h2>11. Transitions, transforms and animations</h2><div class="sample row"><button class="btn">Hover over me</button><div class="circle" aria-label="Pulsing animated circle"></div></div></section>
+<section class="demo" id="variables"><h2>12. Variables and functions</h2><div class="sample"><div style="--brand:#0e7490;background:var(--brand);color:white;padding:16px;border-radius:10px;width:min(100%,420px)">This block uses a CSS custom property and a responsive width.</div></div></section>
+</main></body></html>
