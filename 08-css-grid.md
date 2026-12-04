@@ -11,6 +11,10 @@ CSS Grid is a two-dimensional layout system. It lets you control rows and column
   gap: 16px;
 }
 ```
+
+### Output
+The direct children are arranged in three equal-width columns with 16 pixels of space between grid items.
+
 The direct children become grid items.
 
 ## 3. Define columns and rows
@@ -22,6 +26,10 @@ The direct children become grid items.
   gap: 20px;
 }
 ```
+
+### Output
+The grid has two columns: the first is 200 pixels wide and the second takes the remaining available space. It has three rows sized according to the content and available space, with 20 pixels between tracks.
+
 The `fr` unit represents a fraction of available space.
 
 ## 4. repeat() and minmax()
@@ -38,6 +46,10 @@ The `fr` unit represents a fraction of available space.
   gap: 1rem;
 }
 ```
+
+### Output
+The first container shows three equal columns. The second creates as many columns of at least 220 pixels as fit, and each column can grow to share available space.
+
 - `repeat()` avoids repeating the same track definition.
 - `minmax()` sets minimum and maximum track sizes.
 - `auto-fit` and `auto-fill` help create flexible track patterns.
@@ -48,6 +60,10 @@ The `fr` unit represents a fraction of available space.
   grid-column: span 2;
 }
 ```
+
+### Output
+An element with the `featured` class stretches across two grid columns.
+
 An item can span multiple columns or rows.
 
 ## 6. Flexbox or Grid?
