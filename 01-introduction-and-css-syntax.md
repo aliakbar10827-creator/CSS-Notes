@@ -19,6 +19,9 @@ p {
 }
 ```
 
+### Output
+Every paragraph (`<p>`) on the connected HTML page appears blue with a font size of 18 pixels.
+
 A CSS rule contains:
 - **Selector:** `p` — chooses the elements to style.
 - **Declaration block:** the content inside curly braces.
@@ -33,6 +36,10 @@ In HTML:
 ```html
 <link rel="stylesheet" href="style.css">
 ```
+
+### Output
+The browser loads styles from the external file named `style.css`, if the path is correct.
+
 Styles are stored in a separate file and can be reused across pages.
 
 ### Internal CSS
@@ -44,10 +51,16 @@ Styles are stored in a separate file and can be reused across pages.
 </style>
 ```
 
+### Output
+The page's `h1` headings appear navy blue.
+
 ### Inline CSS
 ```html
 <p style="color: green;">Hello!</p>
 ```
+
+### Output
+The paragraph **Hello!** appears green.
 
 Inline styles are useful in limited cases but are usually harder to maintain.
 
@@ -60,11 +73,14 @@ h1 {
 }
 ```
 
+### Output
+The page's `h1` headings appear purple. The comment is ignored by the browser.
+
 ## 5. The cascade
 
 When more than one CSS rule applies to an element, the browser considers origin, importance, specificity, and source order to determine the winning declaration.
 
-## Best practices
+## Good coding habits
 - Prefer external stylesheets for normal projects.
 - Use readable indentation.
 - Choose meaningful class names.
