@@ -1,0 +1,70 @@
+# 10. Responsive Design and Media Queries
+
+## 1. What is responsive design?
+Responsive design helps a webpage work well on different screen sizes, from phones to large desktop displays.
+
+## 2. Viewport meta tag
+Include this in the HTML `head`:
+```html
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+```
+
+## 3. Flexible sizing
+```css
+.container {
+  width: min(100% - 2rem, 1100px);
+  margin-inline: auto;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+```
+
+## 4. Media queries
+A media query applies styles when a condition matches.
+
+```css
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+@media (max-width: 700px) {
+  .cards { grid-template-columns: 1fr; }
+}
+```
+
+## 5. Mobile-first approach
+Start with styles for smaller screens, then add changes for larger screens.
+
+```css
+.container { padding: 1rem; }
+
+@media (min-width: 768px) {
+  .container { padding: 2rem; }
+}
+```
+
+## 6. Responsive techniques
+- Use flexible widths and max-width.
+- Use Flexbox or Grid.
+- Let images scale within their containers.
+- Avoid fixed widths that cause horizontal scrolling.
+- Choose breakpoints when content needs them.
+- Test different screen sizes with browser developer tools.
+
+## 7. Reduced motion
+```css
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto;
+    animation-duration: 0.01ms;
+    transition-duration: 0.01ms;
+  }
+}
+```
+Responsive design is about making content usable at different sizes, not merely shrinking a desktop page.
